@@ -52,6 +52,23 @@ See [`opencode/README.md`](opencode/README.md) for the full setup runbook,
 including the CLIProxyAPI gateway that backs Anthropic.
 
 
+## Claude Code
+
+`claude/` holds the global `CLAUDE.md` and my own skills. The rest of `~/.claude`
+is runtime state, so only these are linked:
+
+```sh
+mkdir -p ~/.claude/skills
+ln -s ~/projects/dotfiles/claude/CLAUDE.md ~/.claude/CLAUDE.md
+ln -s ~/projects/dotfiles/claude/skills/worktree-dev-setup ~/.claude/skills/worktree-dev-setup
+```
+
+`ln` fails if a file is already there. Merge anything worth keeping, delete it,
+then run the command again.
+
+`CLAUDE.md` also refers to the `caveman` skill, which is third-party and not
+tracked here. Install it separately.
+
 ## RClone Mount
 Command:
 ```sh
