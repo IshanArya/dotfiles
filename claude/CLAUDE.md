@@ -11,7 +11,7 @@ Writing or editing `AGENTS.md`, `CLAUDE.md`, `SPECS.md`: read `caveman` skill (`
 
 Reader know nothing. Write for them. Short, plain, human.
 
-For all text read outside chat: specs, plans, reports, tech docs, PRs, commits, Linear, updates, Slack, application text, UI text, anything similar. Not for the three caveman files above.
+For text humans will read: Slack, email, application text, UI text, status updates, anything similar. Only agents read it (some specs, plans, caveman files above): skip.
 
 - First ask: need text at all? UI clear alone: no text. No label, hint, subtitle or description that repeat what reader already see.
 - Draft, then rewrite with Gemini. Always. `agy --model gemini-4-neon-high -p "<these rules + draft>"`. Check facts after. `agy` fail: tell user, no silent skip. You are Gemini: write direct, no `agy` call.

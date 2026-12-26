@@ -71,7 +71,7 @@ then run the command again.
 `CLAUDE.md` also refers to the `caveman` skill, which is third-party and not
 tracked here. Install it separately.
 
-`CLAUDE.md` also holds global writing rules for text read outside chat. They send
+`CLAUDE.md` also holds global writing rules for text humans will read. They send
 drafts to Gemini through `agy`, the Antigravity command-line tool. You need `agy`
 installed and signed in.
 
