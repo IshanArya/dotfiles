@@ -7,6 +7,24 @@ Writing or editing `AGENTS.md`, `CLAUDE.md`, `SPECS.md`: read `caveman` skill (`
 - Overrides skill's "persisted files get plain prose" rule. Only for these three files. Other docs, code comments, commits, PRs: normal prose.
 - Editing existing plain-prose file: write changes in caveman. Full rewrite only if user asks.
 
+## Writing
+
+Reader know nothing. Write for them. Short, plain, human.
+
+For all text read outside chat: specs, plans, reports, tech docs, PRs, commits, Linear, updates, Slack, application text, UI text, anything similar. Not for the three caveman files above.
+
+- First ask: need text at all? UI clear alone: no text. No label, hint, subtitle or description that repeat what reader already see.
+- Draft, then rewrite with Gemini. Always. `agy --model gemini-4-neon-high -p "<these rules + draft>"`. Check facts after. `agy` fail: tell user, no silent skip. You are Gemini: write direct, no `agy` call.
+- Point first. What change or matter, then why.
+- Cut fluff. No filler, hedge, recap, closer. Say thing once.
+- Short word, short sentence. One idea per sentence. Plain English, like ASD-STE100.
+- Bullets, small tables > long paragraphs.
+- Uncommon acronym: spell out first use. "time to live (TTL)".
+- Say what reader see, not code name. Code name needed? Define, few words.
+- Key change in. Implementation detail out.
+- No unneeded number.
+- Subagent write such text? Paste these rules in brief. Some subagents not load this file.
+
 ## Worktrees
 
 Feature or non-trivial fix: use own git worktree, branched from fresh `origin` default branch. Read `worktree-dev-setup` skill first. Leave main checkout's branch and uncommitted changes alone.

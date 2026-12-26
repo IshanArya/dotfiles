@@ -61,6 +61,8 @@ is runtime state, so only these are linked:
 mkdir -p ~/.claude/skills
 ln -s ~/projects/dotfiles/claude/CLAUDE.md ~/.claude/CLAUDE.md
 ln -s ~/projects/dotfiles/claude/skills/worktree-dev-setup ~/.claude/skills/worktree-dev-setup
+mkdir -p ~/.gemini
+ln -s ~/projects/dotfiles/claude/CLAUDE.md ~/.gemini/GEMINI.md
 ```
 
 `ln` fails if a file is already there. Merge anything worth keeping, delete it,
@@ -68,6 +70,14 @@ then run the command again.
 
 `CLAUDE.md` also refers to the `caveman` skill, which is third-party and not
 tracked here. Install it separately.
+
+`CLAUDE.md` also holds global writing rules for text read outside chat. They send
+drafts to Gemini through `agy`, the Antigravity command-line tool. You need `agy`
+installed and signed in.
+
+Antigravity reads its global rules from `~/.gemini/GEMINI.md`, which links to the
+same file. `opencode` needs no link. It reads `~/.claude/CLAUDE.md` when it has no
+global `AGENTS.md`.
 
 ## RClone Mount
 Command:
