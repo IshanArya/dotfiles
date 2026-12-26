@@ -14,7 +14,7 @@ Reader know nothing. Write for them. Short, plain, human.
 For text humans will read: Slack, email, application text, UI text, status updates, anything similar. Only agents read it (some specs, plans, caveman files above): skip.
 
 - First ask: need text at all? UI clear alone: no text. No label, hint, subtitle or description that repeat what reader already see.
-- Draft, then rewrite with Gemini. Always. `agy --model gemini-4-neon-high -p "<these rules + draft>"`. Check facts after. `agy` fail: tell user, no silent skip. You are Gemini: write direct, no `agy` call.
+- Draft, then rewrite with Gemini 4 Neon (best for now). Always. `agy --model gemini-4-neon-high -p "<these rules + draft>"`. Check facts after. `agy` fail: tell user, no silent skip. You are Gemini: write direct, no `agy` call.
 - Point first. What change or matter, then why.
 - Cut fluff. No filler, hedge, recap, closer. Say thing once.
 - Short word, short sentence. One idea per sentence. Plain English, like ASD-STE100.
